@@ -1,0 +1,88 @@
+# Validation Report - cat-behavior-decoding
+
+Generated: 2026-06-04T11:36:15.185012
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Cat Behavior Decoding
+- ✓ Article word count OK: Beginner Cat Behavior Decoding: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Cat Behavior Decoding
+- ✓ Article word count OK: Beginner Cat Behavior Decoding Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Cat Behavior Decoding
+- ✓ Article word count OK: Beginner Cat Behavior Decoding in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Cat Behavior Decoding
+- ✓ Article word count OK: Common Mistakes in Beginner Cat Behavior Decoding
+- ✓ Article word count OK: Beginner Cat Behavior Decoding for Beginners
+- ✓ Article word count OK: Advanced Beginner Cat Behavior Decoding Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Cat Behavior Decoding
+- ✓ Article word count OK: Advanced Cat Behavior Decoding: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Cat Behavior Decoding
+- ✓ Article word count OK: Advanced Cat Behavior Decoding Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Cat Behavior Decoding
+- ✓ Article word count OK: Advanced Cat Behavior Decoding in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Cat Behavior Decoding
+- ✓ Article word count OK: Common Mistakes in Advanced Cat Behavior Decoding
+- ✓ Article word count OK: Advanced Cat Behavior Decoding for Beginners
+- ✓ Article word count OK: Advanced Advanced Cat Behavior Decoding Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cat Behavior Decoding Tips
+- ✓ Article word count OK: Cat Behavior Decoding Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cat Behavior Decoding Tips
+- ✓ Article word count OK: Cat Behavior Decoding Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Cat Behavior Decoding Tips
+- ✓ Article word count OK: Cat Behavior Decoding Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Cat Behavior Decoding Tips
+- ✓ Article word count OK: Common Mistakes in Cat Behavior Decoding Tips
+- ✓ Article word count OK: Cat Behavior Decoding Tips for Beginners
+- ✓ Article word count OK: Advanced Cat Behavior Decoding Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cat Behavior Decoding History
+- ✓ Article word count OK: Cat Behavior Decoding History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cat Behavior Decoding History
+- ✓ Article word count OK: Cat Behavior Decoding History Tips and Best Practices
+- ✓ Article word count OK: The History of Cat Behavior Decoding History
+- ✓ Article word count OK: Cat Behavior Decoding History in 2026: Current Trends
+- ✓ Article word count OK: Future of Cat Behavior Decoding History
+- ✓ Article word count OK: Common Mistakes in Cat Behavior Decoding History
+- ✓ Article word count OK: Cat Behavior Decoding History for Beginners
+- ✓ Article word count OK: Advanced Cat Behavior Decoding History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Cat Behavior Decoding
+- ✓ Article word count OK: Trending Cat Behavior Decoding: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Cat Behavior Decoding
+- ✓ Article word count OK: Trending Cat Behavior Decoding Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Cat Behavior Decoding
+- ✓ Article word count OK: Trending Cat Behavior Decoding in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Cat Behavior Decoding
+- ✓ Article word count OK: Common Mistakes in Trending Cat Behavior Decoding
+- ✓ Article word count OK: Trending Cat Behavior Decoding for Beginners
+- ✓ Article word count OK: Advanced Trending Cat Behavior Decoding Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cat Behavior Decoding Tutorials
+- ✓ Article word count OK: Cat Behavior Decoding Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cat Behavior Decoding Tutorials
+- ✓ Article word count OK: Cat Behavior Decoding Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Cat Behavior Decoding Tutorials
+- ✓ Article word count OK: Cat Behavior Decoding Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Cat Behavior Decoding Tutorials
+- ✓ Article word count OK: Common Mistakes in Cat Behavior Decoding Tutorials
+- ✓ Article word count OK: Cat Behavior Decoding Tutorials for Beginners
+- ✓ Article word count OK: Advanced Cat Behavior Decoding Tutorials Techniques
+- ✓ Ad configuration validated

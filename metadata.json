@@ -1,0 +1,59 @@
+{
+  "siteId": "cat-behavior-decoding",
+  "generatedAt": "2026-06-04T11:36:15.185157",
+  "categories": [
+    "beginner-cat-behavior-decoding",
+    "advanced-cat-behavior-decoding",
+    "tips-cat-behavior-decoding",
+    "history-cat-behavior-decoding",
+    "trending-cat-behavior-decoding",
+    "tutorials-cat-behavior-decoding"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-cat-behavior-decoding",
+      "category_name": "Beginner Cat Behavior Decoding"
+    },
+    {
+      "category_slug": "advanced-cat-behavior-decoding",
+      "category_name": "Advanced Cat Behavior Decoding"
+    },
+    {
+      "category_slug": "tips-cat-behavior-decoding",
+      "category_name": "Cat Behavior Decoding Tips"
+    },
+    {
+      "category_slug": "history-cat-behavior-decoding",
+      "category_name": "Cat Behavior Decoding History"
+    },
+    {
+      "category_slug": "trending-cat-behavior-decoding",
+      "category_name": "Trending Cat Behavior Decoding"
+    },
+    {
+      "category_slug": "tutorials-cat-behavior-decoding",
+      "category_name": "Cat Behavior Decoding Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "cat-behavior-decoding",
+    "color_scheme": {
+      "name": "Ocean Blue",
+      "primary": "#1e3a8a",
+      "secondary": "#3b82f6",
+      "accent": "#60a5fa",
+      "background": "#f8fafc",
+      "text": "#1e293b",
+      "light": "#f1f5f9"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "centered",
+    "site_title": "Cat Behavior Decoding Central",
+    "articles_per_row": 3
+  }
+}
